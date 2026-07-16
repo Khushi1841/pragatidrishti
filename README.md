@@ -1,16 +1,59 @@
-# React + Vite
+# PragatiDrishti
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+PragatiDrishti is a civic-tech web application for public infrastructure transparency. It brings citizen reporting, RTI support, fund tracking, contractor updates, government dashboards and AI-style audit alerts into one role-based interface.
 
-Currently, two official plugins are available:
+## Why This Project Matters
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Public infrastructure projects often lose trust when citizens cannot see progress, budgets, complaints or responsible stakeholders clearly. PragatiDrishti explores how a digital dashboard can make project status, fund flow and citizen feedback easier to track.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Role-based flows for citizens, authorities, contractors and admins.
+- Citizen dashboards for nearby projects, issue reporting, RTI complaints and budget voting.
+- Authority dashboards for project monitoring, fund tracking, RTI responses and contractor management.
+- Admin views for reports, user management, system analytics and AI alerts.
+- Contractor dashboard and leaderboard for accountability.
+- Multilingual structure through translation constants.
+- Accessibility widget and public guest feedback flow.
+- Reusable dashboard components for KPI cards, charts, tables, progress bars and alerts.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript
+- React Router
+- CSS Modules and custom CSS
+- Context API
+- ESLint
+
+## Project Structure
+
+```text
+src/
+  components/       reusable UI, dashboard, report, map and RTI components
+  context/          auth, language and data context providers
+  constants/        roles, routes, dummy data, translations, states and districts
+  pages/            citizen, authority, admin, contractor, landing and public pages
+  routes/           protected and public route wrappers
+  utils/            helpers for roles and currency formatting
+```
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Resume Highlights
+
+- Designed a multi-role civic-tech product with dashboards for citizens, authorities, contractors and admins.
+- Implemented reusable React components for reports, RTI workflows, fund tracking and analytics-style views.
+- Built a scalable frontend structure using routing, context providers, constants and modular page organization.
